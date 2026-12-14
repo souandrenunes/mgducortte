@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mgducortte | Barbearia em Rio Doce, Olinda</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="canonical" href="https://www.mgducortte.com.br/">
+<meta name="description" content="Barbearia Mgducortte em Rio Doce, Olinda. Corte, barba, luzes e nevou, com 4 anos de casa. Agende pelo WhatsApp.">
+<style>
+:root{--r:#d71920;--bg:#0c0c0c;--card:#171717;--line:#2a2a2a;--tx:#f4f4f4;--mut:#a8a8a8}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5}
+a{color:inherit;text-decoration:none}
+h1,h2{font-family:Impact,'Arial Black',sans-serif;letter-spacing:.04em;font-weight:400;text-transform:uppercase}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+nav{position:sticky;top:0;z-index:5;background:rgba(12,12,12,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav img{height:42px}
+nav .links{display:flex;gap:18px;font-size:.9rem;color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--r);color:#fff;font-weight:700;padding:13px 22px;border-radius:999px;border:0;font-size:1rem}
+.btn.ghost{background:transparent;border:2px solid #fff}
+.hero{position:relative;overflow:hidden;background:radial-gradient(700px 520px at 80% 35%,rgba(215,25,32,.22),transparent 65%),linear-gradient(180deg,#111,#0c0c0c)}
+.hero .wrap{position:relative;display:grid;gap:28px;align-items:center;padding-top:36px;padding-bottom:56px}
+.hero figure{position:relative;margin:0;max-width:380px;width:100%;justify-self:center}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 40%;border-radius:22px;display:block;border:2px solid rgba(255,255,255,.14);box-shadow:0 24px 60px rgba(0,0,0,.65),0 0 0 10px rgba(215,25,32,.12)}
+.hero figure::after{content:"4 anos de casa";position:absolute;left:-8px;bottom:18px;background:var(--r);color:#fff;font-weight:700;font-size:.85rem;padding:8px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.hero h1{font-size:clamp(2.6rem,11vw,5.2rem);line-height:1;margin:8px 0 14px}
+.hero p{color:#ddd;max-width:520px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 24px}
+.facts span{border:1px solid #444;border-radius:999px;padding:6px 14px;font-size:.88rem;background:rgba(255,255,255,.04)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+@media(min-width:820px){.hero .wrap{grid-template-columns:1.15fr .85fr;gap:48px;padding-top:70px;padding-bottom:80px}.hero figure{max-width:none}}
+.tag{color:var(--r);font-weight:700;letter-spacing:.12em;font-size:.8rem;text-transform:uppercase}
+.hero p{color:#ddd;max-width:520px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 24px}
+.facts span{border:1px solid #444;border-radius:999px;padding:6px 14px;font-size:.88rem;background:rgba(0,0,0,.4)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:2rem;margin-bottom:6px}
+h2 em{color:var(--r);font-style:normal}
+.sub{color:var(--mut);margin-bottom:28px}
+.serv{display:grid;gap:10px}
+.s{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.s b{display:block}.s small{color:var(--mut)}
+.s .p{font-family:Impact,sans-serif;font-size:1.4rem;color:var(--r);white-space:nowrap}
+.s a.mini{font-size:.82rem;border:1px solid var(--r);color:var(--r);padding:6px 12px;border-radius:999px;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.grid img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
+.clube{display:grid;gap:14px}
+.plan{background:linear-gradient(160deg,#2a0b0d,#171717);border:1px solid var(--r);border-radius:18px;padding:24px}
+.plan .p{font-family:Impact,sans-serif;font-size:2.6rem;color:#fff}.plan .p small{font-size:1rem;color:var(--mut);font-family:system-ui}
+.plan ul{margin:12px 0 18px 18px;color:#ddd}
+.team{display:grid;gap:22px;align-items:center}
+.team img{width:100%;border-radius:18px;max-height:480px;object-fit:cover}
+.score{display:flex;align-items:center;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.score b{font-family:Impact,sans-serif;font-size:3rem;line-height:1}
+.stars{color:#fbbc04;letter-spacing:3px;font-size:1.3rem}
+.score small{color:var(--mut)}
+.revs{display:grid;gap:12px}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.rv .stars{font-size:.95rem}
+.rv p{margin:8px 0;font-size:1.02rem}
+.rv small{color:var(--mut)}
+.feito{margin-top:14px;font-size:.8rem}.feito a{color:#fff;text-decoration:underline}
+@media(min-width:760px){.revs{grid-template-columns:1fr 1fr}}
+.map iframe{width:100%;height:300px;border:0;border-radius:14px;filter:grayscale(.6) contrast(1.1)}
+.hrs{display:grid;gap:6px;margin:16px 0}
+.hrs div{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0}
+footer{padding:36px 0 110px;text-align:center;color:var(--mut);font-size:.88rem;border-top:1px solid var(--line)}
+footer img{height:70px;margin-bottom:10px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:9;background:#25d366;color:#fff;font-weight:700;border-radius:999px;padding:14px 20px;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+@media(min-width:760px){.grid{grid-template-columns:repeat(4,1fr)}.clube{grid-template-columns:1fr 1fr}.team{grid-template-columns:1fr 1fr}.serv{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){nav .links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a href="#topo"><img src="logo.svg" alt="Mgducortte"></a>
+  <div class="links"><a href="#servicos">Serviços</a><a href="#clube">Clube</a><a href="#cortes">Cortes</a><a href="#onde">Onde estamos</a></div>
+  <a class="btn" href="https://wa.me/5581920058969?text=Oi%20Gabriel%2C%20quero%20agendar%20um%20hor%C3%A1rio%20na%20Mgducortte" style="padding:9px 16px;font-size:.9rem">Agendar</a>
+</div></nav>
+
+<header class="hero" id="topo"><div class="wrap">
+  <figure><img src="img/f26.jpg" alt="Gabriel cortando o cabelo de um cliente na Mgducortte"></figure>
+  <div>
+  <div class="tag">Barbearia em Rio Doce, Olinda</div>
+  <h1>Mgducortte</h1>
+  <p style="font-size:1.25rem;font-weight:600;color:#fff;margin-bottom:8px">Você senta na cadeira. Sai do jeito que imaginou.</p>
+  <p>Corte feito com calma, conversa de verdade e o capricho de quem vive disso há 4 anos. Sem molde pronto: aqui o estilo é o seu.</p>
+  <div class="facts"><span>✂️ Corte, barba e química</span><span>💈 Atendimento direto com o Gabriel</span><span>🕘 Hora marcada ou ordem de chegada</span></div>
+  <div class="cta">
+    <a class="btn" href="https://wa.me/5581920058969?text=Oi%20Gabriel%2C%20quero%20agendar%20um%20hor%C3%A1rio%20na%20Mgducortte">Garantir meu horário</a>
+    <a class="btn ghost" href="#servicos">Ver serviços e preços</a>
+  </div>
+</div>
+</div></header>
+
+<section id="servicos"><div class="wrap">
+  <h2>O que fazemos <em>por aqui</em></h2>
+  <p class="sub">Preço claro, sem surpresa na hora de pagar. Escolheu? Um toque e o Gabriel já recebe o seu pedido.</p>
+  <div class="serv">
+    <div class="s"><div><b>Corte masculino</b><small>30 min</small></div><span class="p">R$ 25</span><a class="mini" href="https://wa.me/5581920058969?text=Quero%20agendar%20um%20corte%20masculino">Agendar</a></div>
+    <div class="s"><div><b>Barba</b><small>20 min</small></div><span class="p">R$ 15</span><a class="mini" href="https://wa.me/5581920058969?text=Quero%20agendar%20barba">Agendar</a></div>
+    <div class="s"><div><b>Corte + barba</b><small>45 min</small></div><span class="p">R$ 40</span><a class="mini" href="https://wa.me/5581920058969?text=Quero%20agendar%20corte%20%2B%20barba">Agendar</a></div>
+    <div class="s"><div><b>Sobrancelha</b><small>9 min</small></div><span class="p">R$ 5</span><a class="mini" href="https://wa.me/5581920058969?text=Quero%20agendar%20sobrancelha">Agendar</a></div>
+    <div class="s"><div><b>Pigmentação</b><small>15 min</small></div><span class="p">R$ 15</span><a class="mini" href="https://wa.me/5581920058969?text=Quero%20agendar%20pigmenta%C3%A7%C3%A3o">Agendar</a></div>
+    <div class="s"><div><b>Luzes</b><small>1h50</small></div><span class="p">R$ 60</span><a class="mini" href="https://wa.me/5581920058969?text=Quero%20agendar%20luzes">Agendar</a></div>
+    <div class="s"><div><b>Reflexo</b><small>2h</small></div><span class="p">R$ 75</span><a class="mini" href="https://wa.me/5581920058969?text=Quero%20agendar%20reflexo">Agendar</a></div>
+    <div class="s"><div><b>Nevou</b><small>2h</small></div><span class="p">R$ 80</span><a class="mini" href="https://wa.me/5581920058969?text=Quero%20agendar%20nevou">Agendar</a></div>
+  </div>
+  <p class="sub" style="margin-top:16px">Dinheiro, pix ou cartão. Você escolhe.</p>
+</div></section>
+
+<section id="clube"><div class="wrap">
+  <h2>Clube <em>MG</em></h2>
+  <p class="sub">Para quem não abre mão de estar sempre alinhado: um valor fixo no mês e a cadeira garantida sempre que precisar.</p>
+  <div class="clube">
+    <div class="plan"><b>Corte à vontade</b><div class="p">R$ 80 <small>/mês</small></div><ul><li>Corte quantas vezes quiser no mês</li><li>Um valor fixo, sem pensar em preço a cada visita</li></ul><a class="btn" href="https://wa.me/5581920058969?text=Quero%20saber%20do%20Clube%20MG%20-%20corte%20%C3%A0%20vontade">Quero entrar no clube</a></div>
+    <div class="plan"><b>Corte + barba à vontade</b><div class="p">R$ 120 <small>/mês</small></div><ul><li>Corte e barba quantas vezes quiser no mês</li><li>O visual completo, sempre em dia</li></ul><a class="btn" href="https://wa.me/5581920058969?text=Quero%20saber%20do%20Clube%20MG%20-%20corte%20%2B%20barba">Quero entrar no clube</a></div>
+  </div>
+</div></section>
+
+<section id="cortes"><div class="wrap">
+  <h2>Cada cabeça, <em>uma história</em></h2>
+  <p class="sub">Do degradê ao platinado, todos os estilos passam por essa cadeira. Mais trabalhos no Instagram <a href="https://instagram.com/mg.ducortte7" style="color:var(--r)">@mg.ducortte7</a>.</p>
+  <div class="grid">
+    <img src="img/f04.jpg" alt="Degradê com desenho" loading="lazy"><img src="img/f09.jpg" alt="Corte com desenho na nuca" loading="lazy">
+    <img src="img/f10.jpg" alt="Platinado" loading="lazy"><img src="img/f22.jpg" alt="Degradê cabelo cacheado" loading="lazy">
+    <img src="img/f27.jpg" alt="Nevou" loading="lazy"><img src="img/f28.jpg" alt="Reflexo" loading="lazy">
+    <img src="img/f05.jpg" alt="Degradê" loading="lazy"><img src="img/f21.jpg" alt="Platinado" loading="lazy">
+  </div>
+</div></section>
+
+<section><div class="wrap team">
+  <img src="img/f23.jpg" alt="Fachada da Mgducortte em Rio Doce" loading="lazy">
+  <div>
+    <h2>A cadeira <em>do Gabriel</em></h2>
+    <p class="sub">A história da Mgducortte</p>
+    <p>Gabriel já teve 3 barbearias. Cada uma ensinou alguma coisa. Foi nesta, em Rio Doce, que ele mais se dedicou.</p>
+    <p style="margin-top:10px">Porque aprendeu que cortar cabelo não é só técnica. É o jeito de cortar e o jeito de tratar quem senta na cadeira.</p>
+    <p style="margin-top:10px">Depois de 4 anos, ele atende sozinho. Quem agenda sabe quem vai cuidar do seu corte, do começo ao fim. Para ele, a barbearia é uma profissão para a vida toda.</p>
+    <p style="margin:16px 0;color:var(--mut)">E um lema guia tudo o que ele faz:<br><i style="color:#fff;font-size:1.15rem">"Nada é impossível para Deus."</i></p>
+    <a class="btn" href="https://wa.me/5581920058969?text=Oi%20Gabriel%2C%20quero%20agendar">Falar com o Gabriel</a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>O que dizem <em>de nós</em></h2>
+  <p class="sub">Quem já sentou na cadeira conta como foi.</p>
+  <div class="score"><b>5,0</b><div><div class="stars">★★★★★</div><small>22 avaliações no Google</small></div></div>
+  <div class="revs">
+    <div class="rv"><div class="stars">★★★★★</div><p>"Atendimento ótimo, menino educado, corte perfeito, levarei meu filho mais vezes."</p><small>sophyaluna56, no Google</small></div>
+    <div class="rv"><div class="stars">★★★★★</div><p>"A melhor de Pernambuco."</p><small>Luiz Pedro, no Google</small></div>
+    <div class="rv"><div class="stars">★★★★★</div><p>"Atendimento de primeira qualidade."</p><small>RDZINN FF, no Google</small></div>
+    <div class="rv"><div class="stars">★★★★★</div><p>"Corta bem demais."</p><small>Rony Silva, no Google</small></div>
+  </div>
+</div></section>
+
+<section id="onde"><div class="wrap map">
+  <h2>Vem <em>conhecer</em></h2>
+  <p class="sub">Avenida Nápoles, 55, Rio Doce, Olinda. Domingo e feriado também tem cadeira.</p>
+  <iframe title="Mapa da Mgducortte" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Avenida+N%C3%A1poles+55+Rio+Doce+Olinda&output=embed"></iframe>
+  <div class="hrs">
+    <div><span>Segunda a sexta</span><b>9h às 18h</b></div>
+    <div><span>Sábado</span><b>9h às 19h</b></div>
+    <div><span>Domingo e feriados</span><b>9h às 17h</b></div>
+  </div>
+  <div class="cta"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Avenida+N%C3%A1poles+55+Rio+Doce+Olinda">Como chegar</a><a class="btn ghost" href="https://instagram.com/mg.ducortte7">Instagram</a></div>
+</div></section>
+
+<section style="text-align:center"><div class="wrap">
+  <h2>Seu próximo corte começa <em>numa mensagem</em></h2>
+  <p class="sub">Chama o Gabriel, escolhe o serviço e o horário. O resto é com ele.</p>
+  <a class="btn" href="https://wa.me/5581920058969?text=Oi%20Gabriel%2C%20quero%20agendar%20um%20hor%C3%A1rio%20na%20Mgducortte">Agendar no WhatsApp</a>
+</div></section>
+
+<footer><div class="wrap"><img src="logo.svg" alt="Mgducortte"><div><i>Nada é impossível para Deus.</i></div><div>Mgducortte, Avenida Nápoles, 55, Rio Doce, Olinda, PE</div><div class="feito">Feito por <a href="https://www.aionconsultoriadigital.com.br">Aion Consultoria Digital</a></div><div>WhatsApp (81) 92005-8969</div></div></footer>
+
+<a class="fab" href="https://wa.me/5581920058969?text=Oi%20Gabriel%2C%20quero%20agendar%20um%20hor%C3%A1rio%20na%20Mgducortte">WhatsApp</a>
+</body></html>
